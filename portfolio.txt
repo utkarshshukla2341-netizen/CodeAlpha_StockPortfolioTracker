@@ -1,0 +1,6 @@
+STOCK PORTFOLIO REPORT
+======================
+AAPL: 10 shares x $180 = $1800
+TSLA: 5 shares x $250 = $1250
+
+Total Investment: $3050
